@@ -1,0 +1,181 @@
+@font-face {
+	font-family: "Clash";
+	src: url("bilder/clash.ttf") format("truetype");
+	font-display: swap;
+}
+
+:root {
+	color-scheme: dark;
+	--nacht: #14100c;
+	--leder: #2a2018;
+	--leder-hell: #3a2c1f;
+	--pergament: #e9dcc0;
+	--matt: #c4b591;
+	--gold: #d9b36a;
+	--gold-hell: #f6dc9c;
+	--gold-dunkel: #7d6136;
+	--linie: rgb(125 97 54 / 0.45);
+	--rand: clamp(1.25rem, 5vw, 4rem);
+}
+
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+
+html { scroll-behavior: smooth; }
+
+body {
+	margin: 0;
+	background: var(--nacht);
+	color: var(--pergament);
+	font: 1.0625rem/1.65 "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
+	overflow-wrap: break-word;
+}
+
+img { display: block; max-width: 100%; height: auto; }
+
+h1, h2, h3, .motto, .plakette, .kurz strong, dt { font-family: "Clash", "Palatino Linotype", Georgia, serif; font-weight: normal; letter-spacing: 0.04em; }
+h2 { margin: 0 0 1.25rem; color: var(--gold); font-size: clamp(1.6rem, 3.4vw, 2.3rem); line-height: 1.2; text-wrap: balance; }
+h2::after { content: ""; display: block; height: 1px; margin-top: 0.7rem; background: linear-gradient(90deg, var(--gold-dunkel), transparent); }
+h3 { margin: 0; font-size: 1.5rem; line-height: 1.2; }
+p { margin: 0 0 1rem; text-wrap: pretty; }
+strong { color: var(--gold-hell); font-weight: normal; }
+.klein { color: var(--matt); font-size: 0.95rem; }
+.ganz { white-space: nowrap; }
+
+/* Only visible while it has the focus. */
+.sprung { position: absolute; z-index: 2; top: 0.75rem; left: 0.75rem; padding: 0.6rem 1rem; color: var(--gold-hell); background: var(--nacht); transform: translateY(-250%); }
+.sprung:focus { transform: none; }
+
+/* ------------------------------------------------------------ Opening */
+
+.auftakt { position: relative; display: grid; min-height: min(100svh, 60rem); overflow: hidden; }
+.auftakt picture { position: absolute; inset: 0 0 1px; }
+.szene { width: 100%; height: 100%; object-fit: cover; object-position: 70% 50%; }
+.auftakt::after {
+	content: "";
+	position: absolute;
+	inset: 0 0 -1px;
+	background:
+		linear-gradient(to top, var(--nacht) 2px, transparent 30%),
+		linear-gradient(to right, rgb(11 7 5 / 0.92) 12%, rgb(11 7 5 / 0.72) 38%, transparent 64%);
+}
+.titel { position: relative; z-index: 1; align-self: center; width: min(50%, 46rem); margin-left: max(0px, (100% - 84rem) / 2); padding: 3rem 0 3rem var(--rand); }
+.titel h1 { margin: 0 0 0 -4%; }
+.titel h1 img { width: 100%; }
+.motto { max-width: 30rem; margin: 0.75rem 0 2rem; font-size: clamp(1.15rem, 2vw, 1.5rem); line-height: 1.45; }
+.titel .klein { margin: 1.1rem 0 0; color: var(--pergament); }
+
+/* Button with hollow corners as in the game */
+.plakette {
+	--ecke: 13px;
+	--flaeche: var(--gold);
+	position: relative;
+	display: inline-block;
+	padding: 0.8em 2em;
+	color: #1c130a;
+	font-size: 1.25rem;
+	line-height: 1.2;
+	text-align: center;
+	text-decoration: none;
+	/* One round hole, moved into the corner; the repetition puts it into the other three as well. */
+	background: radial-gradient(circle at var(--ecke) var(--ecke), transparent var(--ecke), var(--flaeche) calc(var(--ecke) + 0.7px)) calc(-1 * var(--ecke)) calc(-1 * var(--ecke));
+}
+.plakette.gross { font-size: clamp(1.25rem, 2.6vw, 1.6rem); }
+.plakette:hover { --flaeche: var(--gold-hell); }
+a:focus-visible { outline: 2px solid var(--gold-hell); outline-offset: 5px; }
+section:focus { outline: none; }
+
+/* ------------------------------------------------------------ Sections */
+
+main { max-width: 84rem; margin: 0 auto; padding: 0 var(--rand); }
+section { margin: clamp(3.5rem, 8vw, 6.5rem) 0; }
+figure { margin: 0; }
+.schmal { max-width: 46rem; margin-inline: auto; }
+
+.kurz { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem 2rem; margin: 2.5rem 0 0; padding: 0; list-style: none; color: var(--matt); text-align: center; }
+.kurz strong { display: block; color: var(--gold-hell); font-size: clamp(1.5rem, 3vw, 2.1rem); line-height: 1.3; }
+
+.paar { display: grid; grid-template-columns: 2fr 3fr; align-items: center; gap: 2rem 3.5rem; }
+.paar p { font-size: 1.12rem; }
+.paar img { width: 100%; }
+
+.voelker { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.25rem; }
+.voelker article { display: flex; flex-direction: column; padding: 0 1.35rem 1.35rem; background: linear-gradient(var(--leder-hell), var(--leder)); border-top: 3px solid var(--farbe); }
+.voelker p { margin-bottom: 1.1rem; }
+.bildnis { width: calc(100% + 2.7rem); max-width: none; margin: 0 -1.35rem 1.1rem; aspect-ratio: 4 / 3; object-fit: cover; }
+.kopf { display: flex; align-items: center; gap: 0.9rem; margin-bottom: 0.9rem; }
+.kopf img { flex: none; width: 3.6rem; height: 3.6rem; }
+.kopf h3 { color: var(--gold-hell); }
+.voelker .spruch { margin: 0; color: var(--matt); font-style: italic; line-height: 1.35; }
+.koennen { display: grid; gap: 0.35rem; margin: auto 0 0; padding: 0.9rem 0 0; border-top: 1px solid var(--linie); list-style: none; }
+.koennen li { display: flex; align-items: center; gap: 0.7rem; }
+.koennen img { width: 2rem; height: 2rem; }
+
+.bildreihe { display: grid; grid-template-columns: 1fr 1fr; gap: 2.25rem 1.25rem; }
+.bildreihe figure:first-child { grid-column: 1 / -1; }
+.bildreihe img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
+.bildreihe figure:first-child img { aspect-ratio: 21 / 9; }
+figcaption { max-width: 42rem; padding-top: 0.75rem; }
+
+.arten { margin: 0 0 2rem; }
+.arten div { padding: 1rem 0; border-bottom: 1px solid var(--linie); }
+.arten div:last-child { border-bottom: 0; }
+dt { color: var(--gold-hell); font-size: 1.25rem; }
+dd { margin: 0.15rem 0 0; }
+
+.hinweis + .hinweis { margin-top: 1rem; }
+.hinweis { max-width: 48rem; margin-bottom: 0; padding-left: 1.1rem; border-left: 2px solid var(--gold-dunkel); }
+
+.tafel { padding: clamp(1.25rem, 5vw, 3.5rem); background: linear-gradient(var(--leder-hell), var(--leder)); }
+.tafel ol { max-width: 48rem; margin: 0 0 1.5rem; padding-left: 1.4rem; }
+.tafel li { padding: 0.3rem 0 0.3rem 0.4rem; }
+.tafel li::marker { color: var(--gold); }
+.tafel .hinweis { margin-bottom: 2rem; }
+
+.zwei { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; }
+table { width: 100%; margin-bottom: 1rem; border-collapse: collapse; }
+th, td { padding: 0.55rem 0; border-bottom: 1px solid var(--linie); text-align: left; vertical-align: baseline; }
+th { width: 11.5rem; padding-right: 1rem; color: var(--matt); font-weight: normal; }
+kbd { display: inline-block; min-width: 1.7em; padding: 0.05em 0.45em; border: 1px solid var(--gold-dunkel); color: var(--gold-hell); font: inherit; font-size: 0.9em; text-align: center; }
+
+/* ------------------------------------------------------------ 404.html */
+
+.irrweg { max-width: none; min-height: 100svh; padding: 0; }
+.irrweg .szene { position: absolute; inset: 0; object-position: 50% 50%; }
+.irrweg .titel h1 { margin: 0; color: var(--gold-hell); font-size: clamp(2rem, 5vw, 3.4rem); line-height: 1.15; }
+.irrweg .marke img { width: 15rem; }
+
+footer { max-width: 84rem; margin: 0 auto; padding: 2rem var(--rand) 3rem; border-top: 1px solid var(--linie); color: var(--matt); font-size: 0.92rem; }
+footer p { max-width: 60rem; margin-bottom: 0.6rem; }
+footer a { color: var(--gold); text-underline-offset: 0.2em; }
+footer a:hover { color: var(--gold-hell); }
+
+@media (max-width: 70rem) {
+	.voelker { grid-template-columns: 1fr 1fr; }
+	.paar { grid-template-columns: 1fr; }
+}
+
+/* Narrow: the hero above, the title below. */
+@media (max-width: 60rem) {
+	.auftakt::after { background: linear-gradient(to top, var(--nacht) 2px, rgb(20 16 12 / 0.92) 32%, rgb(20 16 12 / 0.6) 55%, transparent 80%); }
+	.titel { align-self: end; justify-self: center; width: 100%; margin: 0; padding: 2rem var(--rand); text-align: center; }
+	.titel h1 { margin: 0; }
+	.titel h1 img { width: min(34rem, 88vw); margin: 0 auto; }
+	.irrweg .marke img { margin: 0 auto; }
+	.motto { margin: 0.5rem auto 1.75rem; }
+	.zwei { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 44rem) {
+	.auftakt picture { bottom: 20%; }
+	.auftakt::after { background: linear-gradient(to top, var(--nacht) 20.5%, rgb(20 16 12 / 0.8) 36%, rgb(20 16 12 / 0.5) 55%, transparent 80%); }
+	.kurz { grid-template-columns: 1fr 1fr; gap: 1rem; }
+	.plakette { padding-inline: 1.25em; }
+	.voelker, .bildreihe { grid-template-columns: 1fr; }
+	.bildreihe figure:first-child img { aspect-ratio: 16 / 9; }
+	th { width: 9.5rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+	html { scroll-behavior: auto; }
+}

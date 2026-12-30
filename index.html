@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Clash of Empires: free medieval battle game for Windows</title>
-<meta name="description" content="Lead your hero and your troops through the forest and bring down the enemy town hall. Vikings, Spartans, Romans or English, 1v1 to 3v3, against the AI or other players. Free for Windows.">
+<meta name="description" content="Lead your hero and your troops through the forest, slay the dragon and bring down the enemy town hall. Vikings, Spartans, Romans or English, 1v1 to 3v3, against the AI or in Ranked. Free for Windows.">
 <meta name="theme-color" content="#14100c">
 <meta name="color-scheme" content="dark">
 
@@ -14,7 +14,7 @@
 <meta property="og:image" content="https://1royalee.github.io/clash-of-empires/bilder/web_vorschau.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="A Viking hero leaps into a group of Spartan warriors, beside him the title Clash of Empires">
+<meta property="og:image:alt" content="A Viking hero with axe and shield fights a Spartan hero, beside them the title Clash of Empires">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="en_US">
 <meta property="og:site_name" content="Clash of Empires">
@@ -33,13 +33,14 @@
 <header class="auftakt">
 	<picture>
 		<source media="(max-width: 44rem)" srcset="bilder/web_schlacht_klein.jpg">
-		<img class="szene" src="bilder/web_schlacht.jpg" alt="A Viking hero leaps into a group of Spartan warriors" width="1920" height="1080" fetchpriority="high">
+		<img class="szene" src="bilder/web_schlacht.jpg" alt="A Viking hero raises his axe and catches the spear of a Spartan hero with his shield" width="1920" height="1080" fetchpriority="high">
 	</picture>
 	<div class="titel">
 		<h1><img src="bilder/titel.png" alt="Clash of Empires" width="1056" height="448"></h1>
 		<p class="motto">Lead your hero. March with your army. Bring down the enemy town hall.</p>
 		<a class="plakette gross" data-download href="https://github.com/1Royalee/clash-of-empires/releases/latest/download/ClashOfEmpires.zip">Download for free</a>
 		<p class="klein"><span data-version>Free</span> for Windows 10 and 11, no Steam and no account needed</p>
+		<p class="zaehler" data-zaehler hidden><strong data-anzahl></strong> <span data-wort>downloads</span> so far</p>
 	</div>
 </header>
 
@@ -47,27 +48,41 @@
 	<ul class="kurz">
 		<li><strong>4</strong> civilizations</li>
 		<li><strong>1v1 to 3v3</strong> AI or real players</li>
-		<li><strong>30 minutes</strong> or so per battle</li>
+		<li><strong>Ranked</strong> five ranks, real players only</li>
 		<li><strong>Free</strong> no ads, no purchases</li>
 	</ul>
 
 	<section class="paar">
 		<div>
 			<h2>You fight in the middle of it</h2>
-			<p>You control one hero from behind the shoulder: strike, block, dodge and use three special abilities. About every half minute your barracks send out new troops that march down two winding roads with you.</p>
+			<p>You control one hero from behind the shoulder: strike, block, dodge and use three special abilities. Every 35 seconds your barracks send out new troops that march down two winding roads with you.</p>
 			<p>Bring down a watchtower to open the way, then the town hall. Whoever loses it loses the battle.</p>
-			<p>After 22 minutes the siege begins: buildings give way more easily, and elite troops join the march. After 40 minutes at the latest, the stronger base wins.</p>
+			<p>After 22 minutes the siege begins: buildings give way more easily, and elite troops join the march. Most battles last about half an hour; after 40 minutes at the latest, the stronger base wins.</p>
 		</div>
 		<figure>
-			<img src="bilder/web_kampf.jpg" alt="The game during a battle: the Viking hero and his soldiers fight Roman legionaries on a forest road, behind them a Roman watchtower, in the corner a small map" width="1600" height="900" loading="lazy">
+			<img src="bilder/web_kampf.jpg" alt="The game during a battle: the Viking hero and his soldiers fight Roman legionaries on a forest road, in the corner a small map" width="1600" height="900" loading="lazy">
 		</figure>
+	</section>
+
+	<section class="drache">
+		<img src="bilder/web_drache.jpg" alt="In the glow of the fire bowls the red dragon opens its jaws in front of a Viking hero behind his shield; a Spartan hero attacks from the side" width="1600" height="760" loading="lazy">
+		<div>
+			<h2>The dragon in the cave</h2>
+			<p>In the middle of the forest lies a cave with two mouths, one towards each base. Every 15 minutes the dragon in it wakes up. It breathes fire, strikes with claws and tail, and grows angrier the more it bleeds.</p>
+			<p>The team that slays it is rewarded at once and stays stronger until the end of the battle.</p>
+		</div>
+		<ul class="gaben">
+			<li><strong>Gold</strong> for every hero of the team</li>
+			<li><strong>More damage</strong> for heroes and troops</li>
+			<li><strong>Healing</strong> that never stops</li>
+		</ul>
 	</section>
 
 	<section>
 		<h2>Four civilizations</h2>
 		<div class="voelker">
 			<article style="--farbe: #7fa6c9">
-				<img class="bildnis" src="bilder/web_wikinger.jpg" alt="Vikings with axes and round shields storm forward beside their hero" width="800" height="600" loading="lazy">
+				<img class="bildnis" src="bilder/web_wikinger.jpg" alt="The Viking hero raises his axe behind a large round shield, beside him an elite fighter in chain mail and an archer" width="800" height="600" loading="lazy">
 				<div class="kopf">
 					<img src="bilder/wikinger.png" alt="" width="256" height="256" loading="lazy">
 					<div><h3>Vikings</h3><p class="spruch">With axe in hand to Valhalla</p></div>
@@ -80,7 +95,7 @@
 				</ul>
 			</article>
 			<article style="--farbe: #d08a4a">
-				<img class="bildnis" src="bilder/web_spartaner.jpg" alt="The Spartan hero raises his spear over his shield" width="800" height="600" loading="lazy">
+				<img class="bildnis" src="bilder/web_spartaner.jpg" alt="The Spartan hero with a wide red crest holds his spear over his shield, his hoplites beside him" width="800" height="600" loading="lazy">
 				<div class="kopf">
 					<img src="bilder/spartaner.png" alt="" width="256" height="256" loading="lazy">
 					<div><h3>Spartans</h3><p class="spruch">With your shield or on it</p></div>
@@ -93,7 +108,7 @@
 				</ul>
 			</article>
 			<article style="--farbe: #c9564a">
-				<img class="bildnis" src="bilder/web_roemer.jpg" alt="Roman legionaries advance behind their large shields, their hero in the background" width="800" height="600" loading="lazy">
+				<img class="bildnis" src="bilder/web_roemer.jpg" alt="The Roman hero with a red crest and his legionaries stand behind their large shields" width="800" height="600" loading="lazy">
 				<div class="kopf">
 					<img src="bilder/roemer.png" alt="" width="256" height="256" loading="lazy">
 					<div><h3>Romans</h3><p class="spruch">Discipline defeats rage</p></div>
@@ -106,7 +121,7 @@
 				</ul>
 			</article>
 			<article style="--farbe: #8fae6b">
-				<img class="bildnis" src="bilder/web_englaender.jpg" alt="The English hero in full armor faces a Roman legionary, behind him two longbowmen" width="800" height="600" loading="lazy">
+				<img class="bildnis" src="bilder/web_englaender.jpg" alt="The English hero in full armor raises his sword, beside him three longbowmen" width="800" height="600" loading="lazy">
 				<div class="kopf">
 					<img src="bilder/englaender.png" alt="" width="256" height="256" loading="lazy">
 					<div><h3>English</h3><p class="spruch">Arrows will blacken the sky</p></div>
@@ -123,17 +138,54 @@
 
 	<section class="bildreihe">
 		<figure>
-			<img src="bilder/web_wald.jpg" alt="An English base from above; behind it the dense forest between the two roads" width="1600" height="686" loading="lazy">
-			<figcaption><strong>The forest</strong> lies between the two roads and hides what happens inside. Enemies only appear on the map when your side can see them.</figcaption>
+			<img src="bilder/web_wald.jpg" alt="A Viking hero follows his soldiers down a forest road past a watchtower" width="1800" height="900" loading="lazy">
+			<figcaption><strong>Two roads</strong> wind through the valley. The forest between them hides what happens inside: enemies only appear on the map when your side can see them.</figcaption>
 		</figure>
 		<figure>
-			<img src="bilder/web_lager.jpg" alt="The Viking hero fights three barbarians at their camp in a clearing" width="1200" height="675" loading="lazy">
-			<figcaption><strong>Barbarians</strong> set up camp in two clearings every 3 to 5 minutes. Defeat them and their gold is yours.</figcaption>
+			<img src="bilder/web_lager.jpg" alt="The Viking hero charges at three barbarians around the campfire of their camp" width="1200" height="675" loading="lazy">
+			<figcaption><strong>Barbarians</strong> hold four camps in the forest and come back every 3 to 5 minutes. Defeat them and their gold is yours.</figcaption>
 		</figure>
 		<figure>
 			<img src="bilder/web_schmiede.jpg" alt="The menu of the smithy with upgrades for hero and troops" width="1200" height="675" loading="lazy">
 			<figcaption><strong>Upgrades</strong> at the smithy, the barracks and the town hall turn gold into better weapons, stronger troops and sturdier walls.</figcaption>
 		</figure>
+	</section>
+
+	<section class="zwei">
+		<div>
+			<h2>Call your horse</h2>
+			<p>Press <kbd>H</kbd> on a road and your horse carries you home. Press it in your base and it takes you to the road of your choice. It only comes when nobody has hit you for five seconds.</p>
+			<p>Watch out on the way: a single hit brings the horse down and leaves you stunned in the dust.</p>
+		</div>
+		<div>
+			<h2>Talk to each other</h2>
+			<p>The chat reaches everybody or only your team, in the lobby and in the middle of the battle. Hold <kbd>Tab</kbd> to see all players with their level and their fights.</p>
+			<p>Just for fun, the leader of a private lobby can allow cheats: five times the strength, flying or a frozen battle. Such a match does not count for anyone.</p>
+		</div>
+	</section>
+
+	<section class="tafel ranked">
+		<h2>Ranked: 3v3 for points</h2>
+		<p>Six real players, no AI, no cheats. Search alone or with up to two friends, who always fight on your side. Points come from the result, the length of the battle and your kills, and beating stronger opponents brings more.</p>
+		<ol class="raenge">
+			<li style="--rang: #b38d6b"><img src="bilder/web_rang_recruit.png" alt="" width="192" height="192" loading="lazy"><strong>Recruit</strong>from 0 points</li>
+			<li style="--rang: #c3cbd3"><img src="bilder/web_rang_knight.png" alt="" width="192" height="192" loading="lazy"><strong>Knight</strong>from 200 points</li>
+			<li style="--rang: #74b0e6"><img src="bilder/web_rang_baron.png" alt="" width="192" height="192" loading="lazy"><strong>Baron</strong>from 450 points</li>
+			<li style="--rang: #f6c85a"><img src="bilder/web_rang_king.png" alt="" width="192" height="192" loading="lazy"><strong>King</strong>from 800 points</li>
+			<li style="--rang: #ea6f8d"><img src="bilder/web_rang_emperor.png" alt="" width="192" height="192" loading="lazy"><strong>Emperor</strong>from 1,200 points</li>
+		</ol>
+	</section>
+
+	<section class="paar profil">
+		<div>
+			<h2>Your name, your banner</h2>
+			<p>Choose one of twelve pictures and one of eight banners for your profile and show up to three badges. Friends and opponents see your card in the lobby, on the overview and after the battle.</p>
+		</div>
+		<ul class="abzeichen">
+			<li style="--farbe: #f0b445"><img src="bilder/web_abzeichen_legend.png" alt="" width="160" height="160" loading="lazy"><strong>Day one Legend</strong><em>Legendary</em>One of the first 100 players who downloaded and started the game.</li>
+			<li style="--farbe: #b87af0"><img src="bilder/web_abzeichen_veteran.png" alt="" width="160" height="160" loading="lazy"><strong>Veteran</strong><em>Epic</em>More than 100 hours in the game.</li>
+			<li style="--farbe: #6aa8e8"><img src="bilder/web_abzeichen_allrounder.png" alt="" width="160" height="160" loading="lazy"><strong>Allrounder</strong><em>Rare</em>Has played every mode: 1v1, 2v2, 3v3 and Ranked.</li>
+		</ul>
 	</section>
 
 	<section class="schmal">
@@ -172,9 +224,12 @@
 				<tr><th scope="row"><kbd>Q</kbd> <kbd>E</kbd> <kbd>R</kbd></th><td>Abilities of your hero, from level 1, 2 and 4</td></tr>
 				<tr><th scope="row"><kbd>F</kbd></th><td>Upgrades at the smithy, barracks and town hall</td></tr>
 				<tr><th scope="row"><kbd>1</kbd> to <kbd>0</kbd></th><td>Buy an upgrade while its menu is open</td></tr>
+				<tr><th scope="row"><kbd>H</kbd></th><td>Call the horse</td></tr>
+				<tr><th scope="row"><kbd>Enter</kbd></th><td>Chat; <kbd>Tab</kbd> switches between everyone and your team</td></tr>
+				<tr><th scope="row"><kbd>Tab</kbd></th><td>Hold for the overview of all players</td></tr>
 				<tr><th scope="row"><kbd>Esc</kbd></th><td>Pause, settings and surrender</td></tr>
 			</table>
-			<p class="klein">Gamepads work too: left stick to move, pressed to sprint, right stick to look around, RB to attack, LB to block, A to dodge, X, Y and RT for the abilities, B for upgrades, Menu for the pause.</p>
+			<p class="klein">Gamepads work too: left stick to move, pressed to sprint, right stick to look around, RB to attack, LB to block, A to dodge, X, Y and RT for the abilities, B for upgrades, down on the D-pad for the horse, Menu for the pause.</p>
 		</div>
 		<div>
 			<h2>Your PC</h2>
@@ -192,8 +247,9 @@
 
 <footer>
 	<p>Clash of Empires is a private, free hobby project. All pictures on this page are from the game. <a href="https://github.com/1Royalee/clash-of-empires">Clash of Empires on GitHub</a></p>
-	<p>This page sets no cookies and loads nothing from other servers. The page and the download are hosted by GitHub, which sees the IP address of every visitor like any web host.</p>
+	<p>This page sets no cookies and has no trackers. The page and the download are hosted by GitHub, which sees the IP address of every visitor like any web host. The number of downloads also comes from GitHub (api.github.com); your browser remembers it for ten minutes.</p>
 	<p>Clash of Empires uses Unreal® Engine. Unreal® is a trademark or registered trademark of Epic Games, Inc. in the United States of America and elsewhere. Unreal® Engine, Copyright 1998 – 2026, Epic Games, Inc. All rights reserved.</p>
+	<p class="studio">Clash of Empires was made by <strong>RoyaleStudio</strong>.</p>
 </footer>
 
 <script src="version.js"></script>

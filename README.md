@@ -1,9 +1,14 @@
 # Clash of Empires
 
-[![A Viking hero leaps into a group of Spartan warriors, beside him the title Clash of Empires](bilder/web_vorschau.jpg)](https://1royalee.github.io/clash-of-empires/)
+[![A Viking hero raises his axe and catches the spear of a Spartan hero with his shield, beside them the title Clash of Empires](bilder/web_vorschau.jpg)](https://1royalee.github.io/clash-of-empires/)
 
 A free medieval battle game for Windows. Lead your hero and your troops down two winding roads and bring down the enemy town hall.
 Vikings, Spartans, Romans or English, 1v1, 2v2 or 3v3, against the AI or other players. A battle lasts about 30 minutes.
+
+- **The dragon** wakes up every 15 minutes in a cave in the middle of the forest. The team that slays it gets gold, more damage and healing until the end.
+- **Your horse** carries you home or back to the road, as long as nobody hits you on the way.
+- **Ranked:** 3v3 with six real players, for points and five ranks from Recruit to Emperor.
+- **Profile** with picture, banner and badges, **chat** with everybody or your team, and cheats for private fun matches.
 
 **[Website](https://1royalee.github.io/clash-of-empires/)** | **[Download for Windows](https://github.com/1Royalee/clash-of-empires/releases/latest/download/ClashOfEmpires.zip)**
 
@@ -27,6 +32,9 @@ The game speaks English and German.
 | Q, E, R | Abilities of your hero, from level 1, 2 and 4 |
 | F | Upgrades at the smithy, barracks and town hall |
 | 1 to 0 | Buy an upgrade while its menu is open |
+| H | Call the horse |
+| Enter | Chat; Tab switches between everyone and your team |
+| Tab | Hold for the overview of all players |
 | Esc | Pause, settings and surrender |
 
 Gamepads work too.
@@ -42,7 +50,7 @@ This repository holds the website; the game itself is under [Releases](https://g
 
 ## Legal
 
-Clash of Empires is a private, free hobby project.
+Clash of Empires is a private, free hobby project, made by RoyaleStudio.
 
 Clash of Empires uses Unreal® Engine. Unreal® is a trademark or registered trademark of Epic Games, Inc. in the United States of America and elsewhere.
 Unreal® Engine, Copyright 1998 – 2026, Epic Games, Inc. All rights reserved.

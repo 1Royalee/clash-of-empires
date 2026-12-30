@@ -1,7 +1,7 @@
 // The only place that changes with a new version of the game. The values belong between the quotation marks.
 const SPIEL = {
-	// It stands at the top of README.txt in the game folder, for example "2026.12.24.2130".
-	version: "2026.12.30.1256",
+	// The same as ReleaseVersion in Config\DefaultGame.ini of the game; the main menu and README.txt show it as well.
+	version: "1.1",
 	// Address of the ZIP file. While it is empty, the page says "Coming soon". Without JavaScript the address in index.html counts.
 	download: "https://github.com/1Royalee/clash-of-empires/releases/latest/download/ClashOfEmpires.zip",
 	// Size of ClashOfEmpires.zip, for example "450 MB". The page leaves out what is empty.
